@@ -2,7 +2,6 @@
 
 ## Data Cleaning and Preparation Using Python
 
-This project was completed as part of the **SkillCraft Technology Data Science Internship – Task 2**.
 
 The objective of this task is to load a Superstore dataset using **Python and Pandas**, inspect the data, identify and handle missing values, remove duplicate records, convert date columns into the appropriate data type, and export the cleaned dataset as a CSV file.
 
